@@ -19,6 +19,18 @@
 - The path forms a butterfly. It is a graph of the system's state,
   not the path of the air itself.
 
+**Experiment: sensitivity to initial conditions**
+
+| Initial difference in x | Separation time (distance > 1) |
+|---|---|
+| 1e-6 | 19.2 |
+| 1e-9 | 25.8 |
+
+- I expected the time to double. It grew by only 6.6.
+- The difference grows exponentially, so
+  λ ≈ ln(1000) / 6.6 ≈ 1.05. The known value is about 0.91.
+- This is a rough estimate from only two runs.
+
 **Next**
-- Start two spheres with a tiny difference and record when they separate.
 - Compare Euler with RK4.
+
